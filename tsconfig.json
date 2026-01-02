@@ -18,8 +18,11 @@
         "name": "next"
       }
     ],
+    "baseUrl": ".",
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./*"], // Alias general para la raíz del proyecto (opcional)
+      "@components/*": ["src/components/*"], // Mapea @components/* a src/components/*
+      "@utils/*": ["src/utils/*"] // Mapea @utils/* a src/utils/*
     }
   },
   "include": [
